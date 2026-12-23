@@ -36,8 +36,6 @@ AMD FPGA MCP는 독립 커뮤니티 프로젝트이며, AMD 공식 제품이 아
 | --- | --- |
 | [`macroKey`](https://github.com/maduinos/macroKey) | Arduino HID 키패드와 Windows용 Python 매크로 GUI 앱 |
 | [`GIFtoRGB565`](https://github.com/maduinos/GIFtoRGB565) | GIF 프레임을 Arduino용 RGB565 PROGMEM 헤더로 변환하는 GUI 도구 |
-| [`turntable`](https://github.com/maduinos/turntable) | Arduino 스테퍼 모터 턴테이블 실험 |
-| [`KiCAD_LIB`](https://github.com/maduinos/KiCAD_LIB) | 심볼, 풋프린트, 3D 모델을 모아둔 개인 KiCad 라이브러리 |
 | [`SlimePet`](https://github.com/maduinos/SlimePet) | PyQt6 기반 데스크톱 슬라임 펫 앱 |
 | [`ArenaTalk`](https://github.com/maduinos/ArenaTalk) | 캐릭터 토론과 Elo 순위를 구현한 데스크톱 앱. 개발 중단, MIT 소스 공개 |
 | [`AutoTrading`](https://github.com/maduinos/AutoTrading) | 개인 암호화폐 트레이딩 리서치 스크립트 (실거래 추천 아님) |

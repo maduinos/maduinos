@@ -8,9 +8,7 @@ repos=(
   AutoTrading
   SlimePet
   macroKey
-  turntable
   GIFtoRGB565
-  KiCAD_LIB
   maduinos
 )
 
